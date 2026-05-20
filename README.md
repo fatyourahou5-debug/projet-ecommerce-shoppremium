@@ -117,9 +117,6 @@ Démarrez les environnements de développement (Frontend + Backend) en une seule
 npm run dev
 ```
 
-L'application sera disponible aux adresses suivantes :
-- **Application Web (Client)** : `http://localhost:5173`
-- **Serveur API (Backend)** : `http://localhost:5000`
 
 ---
 *Développé avec passion pour offrir la meilleure expérience e-commerce possible.*
